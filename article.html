@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article MAGGMALIGHT</title>
+  <meta name="description" content="Conseils MAGGMALIGHT pour réussir votre éclairage intérieur, extérieur et décoratif au Maroc.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    body { background:#f8f7f4; color:var(--black); }
+    .article-top { padding:118px 0 34px; background:linear-gradient(180deg,#fff 0%,#f8f7f4 100%); border-bottom:1px solid rgba(29,29,27,.08); }
+    .article-breadcrumb { display:flex; gap:10px; align-items:center; flex-wrap:wrap; color:var(--text-3); font-size:.78rem; margin-bottom:28px; }
+    .article-breadcrumb a { color:var(--text-2); }
+    .article-badge-row { display:flex; align-items:center; gap:14px; margin-bottom:18px; }
+    .article-badge { background:var(--orange); color:#fff; border-radius:5px; padding:8px 12px; text-transform:uppercase; letter-spacing:.1em; font-size:.68rem; font-weight:800; }
+    .article-date { color:var(--text-3); font-size:.78rem; text-transform:uppercase; letter-spacing:.04em; }
+    .article-heading { max-width:760px; }
+    .article-heading h1 { font-size:clamp(2.2rem,5vw,4.1rem); line-height:1.12; letter-spacing:-.03em; margin-bottom:18px; }
+    .title-line { width:58px; height:2px; background:var(--orange); margin-bottom:20px; }
+    .article-lead { color:var(--text-2); line-height:1.75; max-width:690px; font-size:1rem; }
+    .article-shell { padding:38px 0 72px; }
+    .article-layout { display:grid; grid-template-columns:minmax(0,1fr) 250px; gap:28px; align-items:start; }
+    .hero-image { width:100%; height:min(54vw,500px); min-height:330px; object-fit:cover; border-radius:4px; display:block; box-shadow:0 20px 56px rgba(29,29,27,.12); }
+    .toc { position:sticky; top:94px; background:#efede7; border:1px solid rgba(29,29,27,.08); border-radius:8px; padding:26px 22px; box-shadow:0 18px 44px rgba(29,29,27,.08); }
+    .toc-title { text-transform:uppercase; font-size:.76rem; letter-spacing:.08em; margin-bottom:22px; font-weight:700; }
+    .toc a { display:grid; grid-template-columns:22px 1fr; gap:8px; color:var(--text-2); font-size:.82rem; line-height:1.45; padding:12px 0; }
+    .toc a:first-of-type { color:#9a711c; }
+    .share-line { margin-top:24px; padding-top:18px; border-top:1px solid rgba(29,29,27,.12); display:flex; align-items:center; gap:10px; font-size:.7rem; text-transform:uppercase; }
+    .share-dot { width:28px; height:28px; border-radius:50%; background:#111; color:#fff; display:inline-flex; align-items:center; justify-content:center; font-weight:800; font-size:.72rem; }
+    .article-content { margin-top:34px; }
+    .article-content h2 { font-size:1.55rem; line-height:1.25; margin:38px 0 14px; }
+    .article-content p { color:var(--text-2); line-height:1.8; font-size:.94rem; margin-bottom:14px; }
+    .content-row { display:grid; grid-template-columns:minmax(0,1fr) 38%; gap:34px; align-items:start; margin:28px 0 8px; }
+    .content-row img, .image-grid img { width:100%; height:260px; object-fit:cover; border-radius:3px; display:block; }
+    .tip-box { display:grid; grid-template-columns:58px 1fr; gap:16px; align-items:center; background:#fff; border:1px solid rgba(29,29,27,.08); border-radius:6px; padding:20px; margin:24px 0; box-shadow:0 14px 36px rgba(29,29,27,.06); }
+    .tip-icon { width:58px; height:58px; border-radius:50%; background:linear-gradient(135deg,var(--orange),#ba841c); color:#fff; display:flex; align-items:center; justify-content:center; font-size:1.5rem; }
+    .tip-box strong { display:block; margin-bottom:4px; }
+    .image-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin:24px 0 38px; }
+    .image-grid img { height:160px; margin-bottom:12px; }
+    .image-grid h3 { font-size:.94rem; margin-bottom:7px; }
+    .check-list { display:grid; gap:10px; margin-top:16px; }
+    .check-list li { display:grid; grid-template-columns:22px 1fr; gap:9px; color:var(--text-2); font-size:.92rem; line-height:1.55; }
+    .check-list li::before { content:'✓'; width:18px; height:18px; border-radius:50%; background:#b88721; color:#fff; font-size:.75rem; display:flex; align-items:center; justify-content:center; margin-top:2px; }
+    .article-bottom-nav { display:flex; justify-content:space-between; gap:16px; margin-top:46px; padding-top:26px; border-top:1px solid rgba(29,29,27,.1); }
+    .back-btn { display:inline-flex; align-items:center; gap:9px; color:var(--orange); font-weight:800; font-size:.82rem; }
+    @media(max-width:900px) {
+      .article-layout { grid-template-columns:1fr; }
+      .toc { position:static; order:-1; }
+      .content-row { grid-template-columns:1fr; }
+      .image-grid { grid-template-columns:repeat(2,1fr); }
+    }
+    @media(max-width:560px) {
+      .article-top { padding-top:96px; }
+      .hero-image { min-height:260px; }
+      .image-grid { grid-template-columns:1fr; }
+      .article-bottom-nav { flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar scrolled" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><img src="images/logo.png" alt="MAGGMALIGHT" class="nav-logo-img"></a>
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="index.html#categories" class="nav-link">Produits</a></li>
+        <li><a href="formations.html" class="nav-link">Formations</a></li>
+        <li><a href="realisations.html" class="nav-link">Réalisations</a></li>
+        <li><a href="smart-lighting.html" class="nav-link">Smart Lighting</a></li>
+        <li><a href="blog.html" class="nav-link" >Conseils</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-action-btn" onclick="location.href='category.html?cat=suspensions'" title="Rechercher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      </div>
+      <div class="nav-hamburger" onclick="toggleMobileNav()"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-header">
+    <div class="nav-logo-text"><span class="nav-logo-main" style="color:#1D1D1B">MAGGMA<span class="logo-light">LIGHT</span></span></div>
+    <button class="mobile-nav-close" onclick="toggleMobileNav()">×</button>
+  </div>
+  <div class="mobile-nav-links">
+    <a href="index.html#categories">Produits</a>
+    <a href="formations.html">Formations</a>
+    <a href="realisations.html">Réalisations</a>
+    <a href="smart-lighting.html">Smart Lighting</a>
+    <a href="blog.html">Conseils</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</div>
+
+<main>
+  <section class="article-top">
+    <div class="container">
+      <div class="article-breadcrumb"><a href="index.html">Accueil</a><span>›</span><a href="blog.html">Articles</a><span>›</span><span id="crumbTitle">Article</span></div>
+      <div class="article-heading">
+        <div class="article-badge-row"><span class="article-badge" id="articleCat">Conseils éclairage</span><span class="article-date" id="articleDate">14 mai 2026</span></div>
+        <h1 id="articleTitle">Comment réussir l’éclairage extérieur de votre maison ?</h1>
+        <div class="title-line"></div>
+        <p class="article-lead" id="articleLead">Un bon éclairage extérieur transforme votre maison, renforce la sécurité et sublime vos espaces de vie en plein air.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="article-shell">
+    <div class="container article-layout">
+      <div>
+        <img class="hero-image" id="articleHero" src="images/Spaces/jardin.png" alt="Éclairage extérieur de maison">
+        <article class="article-content">
+          <div class="content-row">
+            <div>
+              <h2 id="section1">1. Les principes d’un bon éclairage</h2>
+              <p id="p1">L’éclairage doit être pensé en fonction de vos besoins et de l’architecture de votre espace. Il permet de sécuriser les déplacements, de mettre en valeur les volumes et de créer une ambiance chaleureuse.</p>
+              <div class="tip-box">
+                <div class="tip-icon">☼</div>
+                <div><strong>Conseil d’expert</strong><p id="tipText">Privilégiez une lumière chaude entre 2700K et 3000K pour une ambiance accueillante et évitez les sources éblouissantes.</p></div>
+              </div>
+            </div>
+            <img id="sideImage" src="images/Spaces/terrasse.png" alt="Détail éclairage">
+          </div>
+
+          <h2 id="section2">2. Les types d’éclairage à privilégier</h2>
+          <p id="p2">Chaque zone a ses besoins. Combinez une lumière fonctionnelle, des points d’accentuation et des sources décoratives pour obtenir un rendu équilibré.</p>
+          <div class="image-grid" id="imageGrid"></div>
+
+          <div class="content-row">
+            <div>
+              <h2 id="section3">3. Où placer vos luminaires ?</h2>
+              <p id="p3">Le placement est essentiel pour obtenir un résultat harmonieux et pratique.</p>
+              <ul class="check-list" id="checkList"></ul>
+            </div>
+            <img id="bottomImage" src="images/Blog/conseils-hero-exterieur.png" alt="Ambiance lumineuse">
+          </div>
+        </article>
+        <div class="article-bottom-nav">
+          <a class="back-btn" href="blog.html">← Retour aux articles</a>
+          <a class="back-btn" href="contact.html">Demander conseil →</a>
+        </div>
+      </div>
+
+      <aside class="toc">
+        <div class="toc-title">Dans cet article</div>
+        <a href="#section1"><span>1.</span><span id="toc1">Les principes d’un bon éclairage</span></a>
+        <a href="#section2"><span>2.</span><span id="toc2">Les types d’éclairage à privilégier</span></a>
+        <a href="#section3"><span>3.</span><span id="toc3">Où placer vos luminaires ?</span></a>
+        <a href="#imageGrid"><span>4.</span><span>Inspirations en images</span></a>
+        <div class="share-line">Partager <span class="share-dot">f</span><span class="share-dot">in</span><span class="share-dot">↗</span></div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-socials" style="margin-bottom:22px">
+          <a href="https://www.instagram.com/maggmalight/" class="footer-social" title="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=100089545215268&locale=fr_FR" class="footer-social" title="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="https://www.youtube.com/@OUHSSAINESAID-LightingDesign" class="footer-social" title="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
+          <a href="https://wa.me/212708032018" class="footer-social" title="WhatsApp" target="_blank" style="background:#25d366;border-color:#25d366;color:#fff"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+        </div>
+    <div class="footer-bottom"><div class="footer-bottom-left">© 2026 MAGGMALIGHT — Tous droits réservés.</div><div class="footer-bottom-right"><a href="blog.html" class="footer-bottom-link">Articles</a><a href="contact.html" class="footer-bottom-link">Contact</a></div></div>
+  </div>
+</footer>
+
+<script>
+const articleDetails = {
+  'eclairage-exterieur-securite-et-esthetique': {
+    cat:'Conseils éclairage', date:'12 mai 2026', time:'6 min',
+    title:'Comment réussir l’éclairage extérieur de votre maison ?',
+    lead:'Un bon éclairage extérieur transforme votre maison, renforce la sécurité et sublime vos espaces de vie en plein air. Découvrez nos conseils pour un éclairage à la fois esthétique et fonctionnel.',
+    hero:'images/Spaces/jardin.png', side:'images/Spaces/terrasse.png', bottom:'images/Blog/conseils-hero-exterieur.png',
+    s1:'1. Les principes d’un bon éclairage extérieur',
+    s2:'2. Les types d’éclairage à privilégier',
+    s3:'3. Où placer vos luminaires ?',
+    p1:'L’éclairage extérieur doit être pensé en fonction de vos besoins et de l’architecture de votre maison. Il permet de sécuriser vos déplacements, de mettre en valeur vos façades et vos aménagements paysagers, tout en créant une ambiance chaleureuse.',
+    p2:'Chaque espace extérieur a ses besoins. Combinez un balisage pour les passages, un éclairage mural pour les façades, des projecteurs doux pour les arbres et une lumière d’ambiance pour les terrasses.',
+    p3:'L’emplacement de vos luminaires est essentiel pour obtenir un résultat harmonieux et pratique.',
+    tip:'Privilégiez une lumière chaude entre 2700K et 3000K pour une ambiance accueillante et évitez les sources éblouissantes.',
+    grid:[
+      ['images/Spaces/jardin.png','Éclairage de balisage','Idéal pour guider les pas et sécuriser les allées.'],
+      ['images/Categories/Appliques Extérieur.png?v=appliques-exterieur-category-20260622-1704','Éclairage mural','Parfait pour mettre en valeur les façades.'],
+      ['images/Blog/conseils-hero-exterieur.png','Éclairage d’accentuation','Pour souligner les arbres et les volumes.'],
+      ['images/Spaces/terrasse.png','Éclairage d’ambiance','Pour profiter pleinement de vos soirées.']
+    ],
+    checks:['Éclairez les allées, escaliers et entrées pour plus de sécurité.','Mettez en valeur vos arbres, massifs et points d’eau.','Soulignez les volumes de votre maison : murs, colonnes et terrasses.','Pensez aux zones de vie : terrasse, pergola, salon de jardin.']
+  },
+  'les-tendances-eclairage-2026-au-maroc': {
+    cat:'Tendances', date:'16 mai 2026', time:'4 min',
+    title:'Les tendances éclairage 2026 au Maroc',
+    lead:'Découvrez les styles, matières et luminaires qui donnent du caractère aux villas, appartements et espaces professionnels.',
+    hero:'images/Categories/(Suspensions).png?v=suspensions-category-20260622-1651', side:'images/Categories/Rails Magnétiques.png?v=rails-category-20260623-1010', bottom:'images/Categories/Spots & Downlights.png?v=spots-downlights-category-20260623-1014',
+    s1:'1. Des luminaires plus sculpturaux', s2:'2. Les solutions techniques invisibles', s3:'3. Comment choisir la bonne tendance',
+    p1:'Les suspensions deviennent de véritables pièces décoratives. Les finitions bois, métal, verre fumé et formes organiques apportent une présence forte sans surcharger l’espace.',
+    p2:'Rails magnétiques, spots discrets et rubans LED permettent de structurer la lumière avec précision, tout en gardant un intérieur élégant et minimal.',
+    p3:'Choisissez une tendance selon l’usage de la pièce, la hauteur sous plafond et l’ambiance recherchée.',
+    tip:'Associez une pièce forte à des sources discrètes pour garder un rendu haut de gamme.',
+    grid:[
+      ['images/Categories/(Suspensions).png?v=suspensions-category-20260622-1651','Suspensions décoratives','Pour créer un point focal.'],
+      ['images/Categories/Rails Magnétiques.png?v=rails-category-20260623-1010','Rails magnétiques','Flexibles et contemporains.'],
+      ['images/Categories/Spots & Downlights.png?v=spots-downlights-category-20260623-1014','Spots intégrés','Propres et techniques.'],
+      ['images/Categories/Ruban LED.png?v=ruban-led-category-20260622-1707','Ruban LED','Pour une ambiance indirecte.']
+    ],
+    checks:['Gardez une cohérence entre les finitions.','Évitez de multiplier les styles dans une seule pièce.','Travaillez la température de couleur dès le départ.','Mélangez éclairage décoratif et éclairage fonctionnel.']
+  },
+  'comment-bien-eclairer-son-salon': {
+    cat:'Conseils', date:'16 mai 2026', time:'5 min',
+    title:'Comment bien éclairer son salon ?',
+    lead:'Les règles simples pour combiner suspension, lampadaire, appliques et lumière indirecte dans un salon confortable.',
+    hero:'images/Spaces/salon.png', side:'images/Categories/Lampadaires.png?v=lampadaires-category-20260622-1710', bottom:'images/Categories/Appliques Intérieur.png?v=appliques-interieur-category-20260623-1015',
+    s1:'1. Créer une base lumineuse confortable', s2:'2. Multiplier les sources', s3:'3. Placer la lumière selon les usages',
+    p1:'Le salon doit rester chaleureux tout en étant pratique. Une lumière générale douce, complétée par des points décoratifs, donne immédiatement plus de profondeur.',
+    p2:'Combinez plafonnier, lampadaire, appliques et ruban LED pour obtenir plusieurs ambiances selon le moment de la journée.',
+    p3:'Placez la lumière près du canapé, autour d’un mur décoratif et dans les coins qui manquent de relief.',
+    tip:'Utilisez une température entre 2700K et 3000K pour un salon accueillant.',
+    grid:[
+      ['images/Spaces/salon.png','Lumière générale','Base douce et homogène.'],
+      ['images/Categories/Lampadaires.png?v=lampadaires-category-20260622-1710','Lampadaire','Pour une lumière d’appoint.'],
+      ['images/Categories/Appliques Intérieur.png?v=appliques-interieur-category-20260623-1015','Appliques','Pour habiller les murs.'],
+      ['images/Categories/Ruban LED.png?v=ruban-led-category-20260622-1707','Ruban LED','Pour une ambiance indirecte.']
+    ],
+    checks:['Évitez une seule source trop forte au plafond.','Ajoutez une lampe près du canapé.','Mettez en valeur les murs texturés ou tableaux.','Installez un variateur si possible.']
+  },
+  'eclairage-led-avantages-et-economies-d-energie': {
+    cat:'Guides', date:'10 mai 2026', time:'4 min',
+    title:'Éclairage LED : avantages et économies d’énergie',
+    lead:'La LED permet de réduire la consommation, améliorer le confort et obtenir une lumière durable pour chaque espace.',
+    hero:'images/Categories/Ruban LED.png?v=ruban-led-category-20260622-1707', side:'images/Categories/Spots & Downlights.png?v=spots-downlights-category-20260623-1014', bottom:'images/Categories/Rails Magnétiques.png?v=rails-category-20260623-1010',
+    s1:'1. Pourquoi choisir la LED ?', s2:'2. Où utiliser la LED ?', s3:'3. Comment optimiser la consommation ?',
+    p1:'Les luminaires LED consomment moins, chauffent peu et offrent une longue durée de vie. Ils conviennent aux maisons, commerces, hôtels et bureaux.',
+    p2:'Spots, rubans, rails magnétiques, appliques et suspensions LED permettent de créer un éclairage complet et moderne.',
+    p3:'Un bon choix de puissance, de température de couleur et de commande permet de garder une lumière confortable sans gaspillage.',
+    tip:'Choisissez une LED de qualité avec un bon rendu des couleurs pour éviter une lumière froide ou fatigante.',
+    grid:[
+      ['images/Categories/Spots & Downlights.png?v=spots-downlights-category-20260623-1014','Spots LED','Pour une lumière précise.'],
+      ['images/Categories/Ruban LED.png?v=ruban-led-category-20260622-1707','Ruban LED','Pour une ambiance indirecte.'],
+      ['images/Categories/Rails Magnétiques.png?v=rails-category-20260623-1010','Rails LED','Pour un éclairage flexible.'],
+      ['images/Categories/Appliques Intérieur.png?v=appliques-interieur-category-20260623-1015','Appliques LED','Pour habiller les murs.']
+    ],
+    checks:['Vérifiez la puissance réelle en watts.','Choisissez 2700K à 3000K pour les espaces chaleureux.','Prévoyez 4000K pour les zones de travail.','Utilisez des variateurs ou scénarios si possible.']
+  },
+  '5-idees-lumineuses-pour-sublimer-votre-chambre': {
+    cat:'Inspiration', date:'5 mai 2026', time:'6 min',
+    title:'5 idées lumineuses pour sublimer votre chambre',
+    lead:'Jouez avec la lumière pour créer une chambre calme, élégante et confortable.',
+    hero:'images/Spaces/chambre-a-coucher.png', side:'images/Categories/Appliques Intérieur.png?v=appliques-interieur-category-20260623-1015', bottom:'images/Categories/Lampadaires.png?v=lampadaires-category-20260622-1710',
+    s1:'1. Créer une ambiance douce', s2:'2. Ajouter des points pratiques', s3:'3. Placer la lumière sans éblouir',
+    p1:'La chambre demande une lumière reposante. Une ambiance trop forte ou trop blanche fatigue rapidement.',
+    p2:'Associez liseuses, appliques, suspension douce et lumière indirecte pour garder le confort au quotidien.',
+    p3:'Placez la lumière sur les côtés du lit, près du dressing et en indirect derrière une tête de lit.',
+    tip:'Préférez une lumière chaude et évitez les sources directement dans les yeux.',
+    grid:[
+      ['images/Spaces/chambre-a-coucher.png','Lumière d’ambiance','Pour une pièce apaisante.'],
+      ['images/Categories/Appliques Intérieur.png?v=appliques-interieur-category-20260623-1015','Appliques de chevet','Pratiques et décoratives.'],
+      ['images/Categories/Ruban LED.png?v=ruban-led-category-20260622-1707','LED indirecte','Idéale derrière une tête de lit.'],
+      ['images/Categories/Suspensions.webp','Suspension douce','Pour structurer la pièce.']
+    ],
+    checks:['Prévoyez deux commandes près du lit.','Évitez les ampoules trop blanches.','Ajoutez une lumière pour le dressing.','Gardez une ambiance simple et chaleureuse.']
+  },
+  'bien-eclairer-son-bureau-pour-plus-de-productivite': {
+    cat:'Guides', date:'8 mai 2026', time:'5 min',
+    title:'Bien éclairer son bureau pour plus de productivité',
+    lead:'Un bon éclairage de bureau améliore le confort visuel, la concentration et l’efficacité.',
+    hero:'images/Spaces/bureau.png', side:'images/Spaces/bureau-secondaire.png', bottom:'images/Categories/Spots & Downlights.png?v=spots-downlights-category-20260623-1014',
+    s1:'1. Éviter la fatigue visuelle', s2:'2. Combiner lumière générale et lumière de travail', s3:'3. Bien orienter les sources',
+    p1:'La lumière doit être suffisante, homogène et non éblouissante. Un bureau mal éclairé fatigue les yeux et réduit la concentration.',
+    p2:'Une base au plafond peut être complétée par une lampe de bureau ou des spots orientables.',
+    p3:'Placez la lumière de côté pour éviter les reflets sur l’écran et les ombres sur le plan de travail.',
+    tip:'Autour de 4000K, la lumière reste claire et confortable pour travailler.',
+    grid:[
+      ['images/Spaces/bureau.png','Éclairage général','Pour une base homogène.'],
+      ['images/Spaces/bureau-secondaire.png','Lampe de travail','Pour plus de précision.'],
+      ['images/Categories/Spots & Downlights.png?v=spots-downlights-category-20260623-1014','Spots orientables','Pour diriger la lumière.'],
+      ['images/Categories/Rails Magnétiques.png?v=rails-category-20260623-1010','Rail magnétique','Pour un bureau flexible.']
+    ],
+    checks:['Évitez les reflets sur l’écran.','Ajoutez une source dédiée au plan de travail.','Choisissez une lumière neutre.','Gardez une intensité réglable si possible.']
+  },
+  'eclairage-de-cuisine-allier-pratique-et-ambiance': {
+    cat:'Conseils', date:'3 mai 2026', time:'4 min',
+    title:'Éclairage de cuisine : allier pratique et ambiance',
+    lead:'La cuisine demande une lumière précise pour cuisiner et une ambiance agréable pour partager les repas.',
+    hero:'images/Spaces/cuisine.png', side:'images/Categories/Ruban LED.png?v=ruban-led-category-20260622-1707', bottom:'images/Categories/Spots & Downlights.png?v=spots-downlights-category-20260623-1014',
+    s1:'1. Éclairer le plan de travail', s2:'2. Ajouter une ambiance conviviale', s3:'3. Placer les luminaires correctement',
+    p1:'Le plan de travail doit recevoir une lumière claire, sans ombre portée. Les spots et rubans LED sont très efficaces sous meubles hauts.',
+    p2:'Une suspension au-dessus de l’îlot ou de la table apporte une touche décorative et chaleureuse.',
+    p3:'Évitez de placer la source derrière vous lorsque vous cuisinez pour ne pas créer d’ombre.',
+    tip:'Mélangez lumière fonctionnelle et lumière décorative pour une cuisine agréable le jour comme le soir.',
+    grid:[
+      ['images/Spaces/cuisine.png','Cuisine éclairée','Base pratique.'],
+      ['images/Categories/Ruban LED.png?v=ruban-led-category-20260622-1707','Sous meubles','Pour le plan de travail.'],
+      ['images/Categories/Spots & Downlights.png?v=spots-downlights-category-20260623-1014','Spots','Pour une lumière nette.'],
+      ['images/Categories/(Suspensions).png?v=suspensions-category-20260622-1651','Suspension','Pour l’îlot ou la table.']
+    ],
+    checks:['Éclairez toute la longueur du plan de travail.','Séparez les circuits ambiance et fonctionnel.','Choisissez une lumière assez claire.','Ajoutez une suspension si la hauteur le permet.']
+  },
+  'rails-magnetiques-pourquoi-les-choisir': {
+    cat:'Produits', date:'21 avril 2026', time:'5 min',
+    title:'Rails magnétiques : pourquoi les choisir ?',
+    lead:'Une solution moderne, flexible et idéale pour les villas contemporaines, showrooms et espaces professionnels.',
+    hero:'images/Categories/Rails Magnétiques.png?v=rails-category-20260623-1010', side:'images/SmartLighting/use-cases-smart-lighting.png', bottom:'images/Categories/Spots & Downlights.png?v=spots-downlights-category-20260623-1014',
+    s1:'1. Une solution flexible', s2:'2. Les modules disponibles', s3:'3. Où installer un rail magnétique ?',
+    p1:'Le rail magnétique permet de déplacer, ajouter ou remplacer des modules facilement selon l’évolution de votre espace.',
+    p2:'Spots, linéaires, projecteurs et suspensions magnétiques offrent plusieurs effets lumineux dans un seul système.',
+    p3:'Il est parfait pour salon, couloir, showroom, cuisine ouverte ou bureau moderne.',
+    tip:'Préparez le plan du rail avant les travaux pour obtenir un rendu propre et intégré.',
+    grid:[
+      ['images/Categories/Rails Magnétiques.png?v=rails-category-20260623-1010','Rail magnétique','Base du système.'],
+      ['images/Categories/Spots & Downlights.png?v=spots-downlights-category-20260623-1014','Modules spots','Pour accentuer.'],
+      ['images/SmartLighting/use-cases-smart-lighting.png','Linéaires','Pour une lumière homogène.'],
+      ['images/SmartLighting/projets-smart-lighting.png','Projet moderne','Pour les intérieurs haut de gamme.']
+    ],
+    checks:['Définissez les zones à éclairer.','Choisissez apparent ou encastré selon le plafond.','Mélangez modules linéaires et spots.','Gardez une alimentation adaptée au système.']
+  },
+  'temperature-de-couleur-2700k-3000k-ou-4000k': {
+    cat:'Guides', date:'15 avril 2026', time:'4 min',
+    title:'Température de couleur : 2700K, 3000K ou 4000K ?',
+    lead:'Comprendre les Kelvin permet de choisir la bonne ambiance lumineuse pour chaque pièce.',
+    hero:'images/Spaces/salle-de-bain.png', side:'images/Spaces/salon.png', bottom:'images/Spaces/bureau.png',
+    s1:'1. Comprendre les Kelvin', s2:'2. Choisir selon la pièce', s3:'3. Éviter les erreurs fréquentes',
+    p1:'Plus la valeur Kelvin est basse, plus la lumière est chaude. Plus elle est haute, plus elle devient blanche et technique.',
+    p2:'2700K convient aux ambiances cosy, 3000K reste chaleureux et moderne, 4000K convient aux zones de travail.',
+    p3:'Évitez de mélanger trop de températures dans une même pièce, sauf si le projet est bien étudié.',
+    tip:'Pour une villa, 3000K est souvent le meilleur équilibre entre élégance et confort.',
+    grid:[
+      ['images/Spaces/salon.png','2700K','Ambiance très chaude.'],
+      ['images/Spaces/chambre-a-coucher.png','3000K','Chaleureux et moderne.'],
+      ['images/Spaces/bureau.png','4000K','Clair pour travailler.'],
+      ['images/Spaces/salle-de-bain.png','Zones techniques','Besoin de précision.']
+    ],
+    checks:['Gardez une cohérence par zone.','Utilisez chaud dans les espaces détente.','Utilisez neutre dans les zones de travail.','Testez la couleur avant installation finale.']
+  },
+  'ruban-led-reussir-son-eclairage-indirect': {
+    cat:'Produits', date:'9 avril 2026', time:'5 min',
+    title:'Ruban LED : réussir son éclairage indirect',
+    lead:'Corniches, cuisine, dressing : les bonnes pratiques pour obtenir une lumière douce et propre.',
+    hero:'images/Categories/Ruban LED.png?v=ruban-led-category-20260622-1707', side:'images/Spaces/cuisine.png', bottom:'images/Spaces/chambre-a-coucher.png',
+    s1:'1. Choisir le bon ruban LED', s2:'2. Prévoir le profil adapté', s3:'3. Installer sans points lumineux visibles',
+    p1:'Le choix dépend de la puissance, de la tension, de l’indice IP et de la température de couleur.',
+    p2:'Un profil aluminium améliore la finition, protège le ruban et aide à dissiper la chaleur.',
+    p3:'Pour une lumière homogène, cachez la source et dirigez-la vers une surface claire.',
+    tip:'Utilisez un diffuseur opale pour éviter les points LED visibles.',
+    grid:[
+      ['images/Categories/Ruban LED.png?v=ruban-led-category-20260622-1707','Ruban LED','Source indirecte.'],
+      ['images/Spaces/cuisine.png','Cuisine','Sous meubles hauts.'],
+      ['images/Spaces/chambre-a-coucher.png','Chambre','Derrière tête de lit.'],
+      ['images/Spaces/salon.png','Salon','Corniche ou meuble TV.']
+    ],
+    checks:['Calculez la puissance totale avant alimentation.','Choisissez un profil aluminium.','Évitez les angles trop serrés.','Prévoyez un accès pour maintenance.']
+  }
+};
+
+articleDetails['creer-une-ambiance-relaxante-dans-la-chambre'] = {
+  ...articleDetails['5-idees-lumineuses-pour-sublimer-votre-chambre'],
+  title:'Créer une ambiance relaxante dans la chambre',
+  date:'28 avril 2026',
+  lead:'Jouez avec la lumière pour favoriser le repos, le bien-être et une atmosphère douce dans la chambre.'
+};
+
+const fallback = articleDetails['eclairage-exterieur-securite-et-esthetique'];
+function slugify(text){ return String(text||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,''); }
+function setText(id, value){ const el=document.getElementById(id); if(el) el.textContent=value; }
+function loadArticle(){
+  const id = new URLSearchParams(location.search).get('id') || new URLSearchParams(location.search).get('article') || 'eclairage-exterieur-securite-et-esthetique';
+  const data = articleDetails[id] || fallback;
+  document.title = data.title + ' - MAGGMALIGHT';
+  setText('crumbTitle', data.title);
+  setText('articleCat', data.cat);
+  setText('articleDate', data.date);
+  setText('articleTitle', data.title);
+  setText('articleLead', data.lead);
+  setText('section1', data.s1);
+  setText('section2', data.s2);
+  setText('section3', data.s3);
+  setText('toc1', data.s1.replace(/^1\.\s*/, ''));
+  setText('toc2', data.s2.replace(/^2\.\s*/, ''));
+  setText('toc3', data.s3.replace(/^3\.\s*/, ''));
+  setText('p1', data.p1);
+  setText('p2', data.p2);
+  setText('p3', data.p3);
+  setText('tipText', data.tip);
+  document.getElementById('articleHero').src = data.hero;
+  document.getElementById('articleHero').alt = data.title;
+  document.getElementById('sideImage').src = data.side;
+  document.getElementById('bottomImage').src = data.bottom;
+  document.getElementById('imageGrid').innerHTML = data.grid.map(item => `<div><img src="${item[0]}" alt="${item[1]}"><h3>${item[1]}</h3><p>${item[2]}</p></div>`).join('');
+  document.getElementById('checkList').innerHTML = data.checks.map(item => `<li>${item}</li>`).join('');
+}
+function toggleMobileNav(){ document.getElementById('mobileNav').classList.toggle('active'); document.getElementById('mobileNav').classList.toggle('open'); }
+loadArticle();
+</script>
+
+<script>
+(function setActiveNavLink() {
+  const page = (window.location.pathname.split('/').pop() || 'index.html').toLowerCase();
+  const hash = window.location.hash;
+  const navLinks = document.querySelectorAll('.nav-link, .mobile-nav-links a');
+
+  function linkTarget(link) {
+    const href = link.getAttribute('href') || '';
+    try {
+      const url = new URL(href, window.location.href);
+      return {
+        href,
+        file: (url.pathname.split('/').pop() || 'index.html').toLowerCase(),
+        hash: url.hash
+      };
+    } catch (err) {
+      return { href, file: '', hash: '' };
+    }
+  }
+
+  function isActive(link) {
+    const label = (link.textContent || '').trim().toLowerCase();
+    const target = linkTarget(link);
+
+    if ((page === 'category.html' || page === 'category (1).html' || page === 'product.html') && label === 'produits') {
+      return true;
+    }
+    if ((page === 'blog.html' || page === 'article.html') && target.file === 'blog.html') {
+      return true;
+    }
+    if (page === 'index.html' && target.file === 'index.html' && target.hash && target.hash === hash) {
+      return true;
+    }
+    return target.file === page && !target.hash;
+  }
+
+  navLinks.forEach(link => {
+    link.classList.remove('active');
+    if (isActive(link)) link.classList.add('active');
+  });
+})();
+</script>
+
+<script src="js/cart.js"></script>
+</body>
+</html>
