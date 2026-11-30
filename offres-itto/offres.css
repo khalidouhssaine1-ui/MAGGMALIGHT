@@ -1,0 +1,130 @@
+/* Offres ITTO (Solo / Duo / Trio) — page produit */
+.bundle-offers {
+  border: 0;
+  margin: 0 0 18px;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+.bundle-offers-title {
+  padding: 0;
+  margin-bottom: 6px;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+.bundle-offer {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  border: 1px solid var(--color-line-strong);
+  border-radius: 10px;
+  background: var(--color-paper);
+  cursor: pointer;
+  transition: border-color .2s, background-color .2s, box-shadow .2s;
+}
+.bundle-offer:hover { border-color: var(--color-amber); }
+.bundle-offer input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.bundle-offer-radio {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-field-border);
+  display: grid;
+  place-items: center;
+}
+.bundle-offer-radio::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-amber);
+  transform: scale(0);
+  transition: transform .2s;
+}
+.bundle-offer-text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.bundle-offer-name {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-ink);
+}
+.bundle-offer-use {
+  font-family: var(--font-sans);
+  font-size: .78rem;
+  line-height: 1.35;
+  color: var(--color-muted);
+}
+.bundle-offer-ribbon {
+  position: absolute;
+  top: -9px;
+  right: 14px;
+  padding: 2px 9px;
+  border-radius: 4px;
+  font-family: var(--font-sans);
+  font-size: .66rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  background: var(--color-amber-soft);
+  color: var(--color-bronze);
+  border: 1px solid var(--color-amber);
+}
+.bundle-offer-ribbon--best {
+  background: var(--color-ink);
+  color: var(--color-amber);
+  border-color: var(--color-ink);
+}
+.bundle-offer-prices {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+.bundle-offer-old {
+  font-size: .72rem;
+  font-weight: 500;
+  color: #D92D20;               /* prix d'origine : rouge, barré */
+}
+.bundle-offer-price {
+  font-family: var(--font-sans);
+  font-size: .92rem;
+  font-weight: 700;
+  color: #E0812A;               /* prix de l'offre : orange */
+}
+
+/* Offre choisie */
+.bundle-offer.is-selected {
+  border-color: var(--color-amber);
+  background: var(--color-amber-tint);
+  box-shadow: 0 0 0 1px var(--color-amber);
+}
+.bundle-offer.is-selected .bundle-offer-radio { border-color: var(--color-amber); }
+.bundle-offer.is-selected .bundle-offer-radio::after { transform: scale(1); }
+.bundle-offer:has(input:focus-visible) {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .bundle-offer { padding: 13px 12px 12px; gap: 10px; }
+  .bundle-offer-name { font-size: .98rem; }
+  .bundle-offer-use { font-size: .72rem; }
+  .bundle-offer-price { font-size: .86rem; }
+  .bundle-offer-old { font-size: .68rem; }
+}
